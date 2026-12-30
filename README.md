@@ -61,6 +61,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [n8n](https://github.com/n8n-io/n8n) — Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ
 - [nocobase](https://github.com/nocobase/nocobase) — NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, No
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable toolkit for adding topical, safety, and dialog rails to LLM-based conversational and agentic systems.
+- [ODAP Gateway](https://github.com/open-data-agent-platform/odap-gateway) — Checks delegated requests for read-only aggregates against the approved metric version and records the query outcome for offline verification.
 - [omnigent](https://github.com/omnigent-ai/omnigent) — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harness
 - [open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, present
 - [open-pencil](https://github.com/open-pencil/open-pencil) — AI-native design editor. Open-source Figma alternative.
